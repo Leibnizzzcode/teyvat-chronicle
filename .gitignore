@@ -1,0 +1,9 @@
+# 只保留 Markdown 与目录结构；原始缓存、截图、OCR 数据不入库
+*
+!*/
+!*.md
+!.gitignore
+!.gitattributes
+!LICENSE
+# 素材目录不入库（含他人视频转写、wiki 批量摘录；如需发布请单独评估版权）
+素材/
