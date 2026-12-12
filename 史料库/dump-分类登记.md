@@ -136,6 +136,7 @@
 - 1263 个带 chapterId，经章节表（`chapterIcon`）标地区：纳塔 104、至冬 84、须弥 79、枫丹 74、蒙德 42、稻妻 23、璃月 21、通用 121，其余为角色传说章（按角色图标记"角色章-XX"）；
 - 3280 个为无章容器/隐藏任务（QUEST_HIDDEN），对白在子任务文件里，暂标"无章"；
 - 映射表：本地 `素材\原始素材\_chapter_region.tsv`（436 章）与 `_quest_region.tsv`（4543 行）。
+- **对白语料库（2026-12-12）**：`BinOutput\Talk` 57643 个文件全量解析，经 TextMapCHS 解析出 **402,267 条台词**（未命中 34,050，约 7.8%，疑似哈希编码变体，待查）；语料存本地 `素材\原始素材\_talk_corpus.tsv`（talkId␞dialogId␞角色␞台词，不入库）。**任务→talk 关联方式尚未解出**（Quest JSON 无直接 talkId 引用，疑经 Lua 或 QuestBrief），关联后即可按任务批量出"任务对白引文"。
 
 ### 2. 字幕（Subtitle\CHS，321 条）
 
