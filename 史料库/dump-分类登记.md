@@ -136,7 +136,8 @@
 - 1263 个带 chapterId，经章节表（`chapterIcon`）标地区：纳塔 104、至冬 84、须弥 79、枫丹 74、蒙德 42、稻妻 23、璃月 21、通用 121，其余为角色传说章（按角色图标记"角色章-XX"）；
 - 3280 个为无章容器/隐藏任务（QUEST_HIDDEN），对白在子任务文件里，暂标"无章"；
 - 映射表：本地 `素材\原始素材\_chapter_region.tsv`（436 章）与 `_quest_region.tsv`（4543 行）。
-- **对白语料库（2026-12-12）**：`BinOutput\Talk` 57643 个文件全量解析，经 TextMapCHS 解析出 **402,267 条台词**（未命中 34,050，约 7.8%，疑似哈希编码变体，待查）；语料存本地 `素材\原始素材\_talk_corpus.tsv`（talkId␞dialogId␞角色␞台词，不入库）。**任务→talk 关联方式尚未解出**（Quest JSON 无直接 talkId 引用，疑经 Lua 或 QuestBrief），关联后即可按任务批量出"任务对白引文"。
+- **对白语料库（2026-12-12）**：`BinOutput\Talk` 57643 个文件全量解析，经 TextMapCHS 解析出 **402,267 条台词**（未命中 34,050，约 7.8%，疑似哈希编码变体，待查）；语料存本地 `素材\原始素材\_talk_corpus.tsv`（talkId␞dialogId␞角色␞台词，不入库）。
+- **任务→对白关联已解（2026-12-12，便宜档命中）**：Quest JSON 的 `talks[].id` ↔ `BinOutput\Talk\Quest\<id>.json` ↔ `dialogList` ↔ TextMapCHS。**全 4543 个任务全量抽取完成：280,131 行台词**（带 questId␞chapterId␞地区␞talkId␞dialogId␞角色␞说话人␞台词）。本地：`_quest_dialogue.tsv`（全量）＋按地区分卷 `_dialogue_<国>.tsv`（纳塔 19572／枫丹 20057／须弥 10763／至冬 10047／稻妻 3341／蒙德 2655／璃月 2437 行；角色章/活动/无章另存 `_dialogue_other.tsv`）。**用途：纳塔/至冬编年 v2 补任务对白；旧五卷 wiki 转录对读审校；版本更新重跑同脚本即得版本差异物证。**
 
 ### 2. 字幕（Subtitle\CHS，321 条）
 
