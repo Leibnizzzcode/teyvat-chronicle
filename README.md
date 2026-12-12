@@ -55,6 +55,7 @@
 
 - 《原神》游戏文本、名称、设定版权归米哈游所有。
 - 本项目为**同人研究/评论**，引文用于史料辨析与评论，非商业用途。
+- **解包数据来源与致谢**（2026-12-12 起）：游戏内文本的核对底本来自 [DimbreathBot/AnimeGameData](https://github.com/DimbreathBot/AnimeGameData)（GitHub 开源仓库，原神客户端解包数据，7.2.0 版）。感谢其创建与维护者，以及前身 GenshinData（Dimbreath 一系，如 [yuanwenjian/GenshinData](https://github.com/yuanwenjian/GenshinData)）的作者与维护者们长期的数据整理工作；登记细节见 `史料库\dump-分类登记.md`。
 - wiki 转录文本遵循其 CC BY-NC-SA 4.0 协议，转载本文引文时请保留出处。
 - 本项目的分析与写作（编年正文、推理、手册）以 **CC BY-NC-SA 4.0** 共享。
 
